@@ -9,6 +9,7 @@ const NAV_LINKS = [
   { label: "Groepslessen", href: "/#services", type: "hash" },
   { label: "Performance", href: "/#services", type: "hash" },
   { label: "Voeding", href: "/#services", type: "hash" },
+  { label: "Tarieven", href: "/tarieven", type: "route" },
   { label: "Team", href: "/team", type: "route" },
   { label: "Contact", href: "/#contact", type: "hash" },
 ];
