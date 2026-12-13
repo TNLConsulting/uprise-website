@@ -46,7 +46,7 @@ const KINESIOTHERAPISTS: TeamMember[] = [
   },
   {
     name: "Wout",
-    role: "Kinesiste",
+    role: "Kinesist",
     photo: "/wout.jpg",
     phone: "+32 473 46 76 28",
     email: "wout@uprise.be",
