@@ -117,7 +117,7 @@ const TeamCard = ({ member }: { member: TeamMember }) => (
       <img
         src={member.photo}
         alt={member.name}
-        className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+        className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
       />
     </div>
     <div className="px-5 py-4">
